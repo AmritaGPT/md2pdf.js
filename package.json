@@ -1,0 +1,23 @@
+{
+  "name": "md2pdf.js",
+  "version": "1.0.0",
+  "description": "Compile Markdown files with Mermaid diagrams and professional styles into PDF documents.",
+  "main": "md2pdf.js",
+  "bin": {
+    "md2pdf": "./md2pdf.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "markdown",
+    "pdf",
+    "compiler",
+    "mermaid",
+    "diagrams",
+    "cli",
+    "puppeteer"
+  ],
+  "author": "AmritaGPT",
+  "license": "MIT"
+}
