@@ -333,8 +333,6 @@ css: |
 } catch (err) {
   console.error('\n❌ Compilation failed:', err.message || err);
 } finally {
-  // Clean up temporary workspace directory
-  try {
     if (fs.existsSync(tempDir)) {
       fs.rmSync(tempDir, { recursive: true, force: true });
     }
@@ -342,3 +340,9 @@ css: |
     // Ignore cleanup errors
   }
 }
+
+// Module Export API
+module.exports = {
+  showHelp,
+};
+
